@@ -1,0 +1,13 @@
+# CSD622 Pattern Recognition and Data Mining coursework
+# Core packages used for notebook analysis and machine learning.
+# This is a practical requirements list, not an exact pip freeze from the original runtime.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+ipykernel
+openpyxl
+mlxtend
